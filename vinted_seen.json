@@ -1,8 +1,6 @@
 {
   "Golden Goose (tamanhos selecionados)": {
     "seen": [
-      "11122797380",
-      "11122648759",
       "11101593921",
       "11139153954",
       "11133493754",
@@ -1000,13 +998,14 @@
       "11235311826",
       "11239401159",
       "11235494277",
-      "11242029918"
+      "11242029918",
+      "11240859325",
+      "11242126061"
     ],
     "failed": {}
   },
   "Zegna (tamanhos selecionados)": {
     "seen": [
-      "10487146091",
       "10487371933",
       "10487798798",
       "10493455571",
@@ -2005,7 +2004,8 @@
       "11240376695",
       "11241705575",
       "11241731631",
-      "11241750056"
+      "11241750056",
+      "11242458588"
     ],
     "failed": {}
   },
@@ -3463,15 +3463,13 @@
       "m45238013854",
       "m34101512317",
       "m26495120396",
-      "m31387075028"
+      "m31387075028",
+      "m39518934056"
     ],
     "failed": {}
   },
   "Maison Margiela (Mercari JP)": {
     "seen": [
-      "m86726986454",
-      "m83037487578",
-      "m91093784615",
       "m63590094899",
       "m89016459433",
       "m47675637870",
@@ -4468,7 +4466,10 @@
       "m43935712519",
       "m42950300474",
       "m93038712775",
-      "m47796728248"
+      "m47796728248",
+      "m97339343768",
+      "m69476428515",
+      "m16652874842"
     ],
     "failed": {}
   },
@@ -5975,17 +5976,6 @@
   },
   "TAG Heuer Carrera (Mercari JP)": {
     "seen": [
-      "m43603642679",
-      "m94893983859",
-      "2JYNNxaCBmhDNdJ5bSiSm3",
-      "m46128420090",
-      "2JYNTvbpHgvdr47NkRxXAt",
-      "2JYNV4WYppGbAwkaPgTGNo",
-      "2JYNfWzzR5eX7X8yqcVqMj",
-      "2JYPdERnMNbktKbZaYkgji",
-      "2JYPkVyNZpXWYvtpBPbfwN",
-      "2JYPkzarqXyKGWqs8XV3q8",
-      "2JYPnZmzhtj5ynhzvd7Hhm",
       "2JYPnmh32KQh626HDrcHS3",
       "2JYPqmLF93NxYJVbWhUbvd",
       "2JYPxj4N66JyLCrbYc9PFT",
@@ -6974,7 +6964,18 @@
       "m68664295382",
       "2JazmL47We8U9q8ehNHZ72",
       "2JSvy8cNyv9iwifHDG7c69",
-      "m75849063884"
+      "m75849063884",
+      "2Jb2pjika5QZdoqciFz4ZZ",
+      "2Jb2rfudMCrD8n4qhhTXog",
+      "2Jb2rgmxbEWL9tT6VgkVoS",
+      "2Jb2rjbWKGgMnZo5SXPbUc",
+      "2Jb2rjvgabE7uZYBeyc9ZD",
+      "2Jb2rnAoKNWuubUcAtS3qo",
+      "2Jb2rnoAKuUotSdoyPNG5j",
+      "2Jb2rqeAYMATXhNkEwH238",
+      "2Jb2rqtvdxPYcb4BjLo8dh",
+      "2Jb2tsAa9JVZ3ioSRJ3Npd",
+      "m63205794293"
     ],
     "failed": {}
   },
@@ -7198,7 +7199,8 @@
       "m52816382377",
       "m86024856241",
       "m23354245699",
-      "m56320238229"
+      "m56320238229",
+      "m35178473247"
     ],
     "failed": {}
   }
