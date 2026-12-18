@@ -2011,8 +2011,6 @@
   },
   "Omega x Swatch": {
     "seen": [
-      "10991516553",
-      "10989112388",
       "10988819084",
       "10989057996",
       "10988742399",
@@ -3010,7 +3008,9 @@
       "11251511299",
       "11252028718",
       "11252150474",
-      "11252164444"
+      "11252164444",
+      "11206292672",
+      "11213655448"
     ],
     "failed": {}
   },
@@ -3465,18 +3465,14 @@
       "m26495120396",
       "m31387075028",
       "m39518934056",
-      "m53858517463"
+      "m53858517463",
+      "m82995245825",
+      "m34278608952"
     ],
     "failed": {}
   },
   "Maison Margiela (Mercari JP)": {
     "seen": [
-      "m22805089053",
-      "m69544124177",
-      "m25641583267",
-      "m55837698809",
-      "m88443797582",
-      "m35706076862",
       "m40509881230",
       "m48729879060",
       "m73904914307",
@@ -4470,7 +4466,13 @@
       "m91561856232",
       "m17746041649",
       "m10469015349",
-      "m94025232084"
+      "m94025232084",
+      "m80841691816",
+      "m21539986121",
+      "m25498745906",
+      "m88525300108",
+      "m86302060472",
+      "m32638196498"
     ],
     "failed": {}
   },
@@ -5978,16 +5980,6 @@
   },
   "TAG Heuer Carrera (Mercari JP)": {
     "seen": [
-      "2JYSJkoW6VeJphnoK7HtSV",
-      "2JYSJmptbeqS6UvBnZLE3S",
-      "2JYSJq3xdhb9hXHxG8crYb",
-      "m26999162299",
-      "m14773640794",
-      "2JYSpmpt24cLpqjcxwrfLn",
-      "m11246212604",
-      "m44516775307",
-      "2JYTDVj9LF9wWS2W3Nk6Vj",
-      "2JYTYqAoiyd6vo2Jif9iuD",
       "2JYTYqJJTfQgXiESRxFz3K",
       "2JYTYqd3RFuC5BkPDtj8fw",
       "m36687347455",
@@ -6977,7 +6969,17 @@
       "m42619555703",
       "2Jb467XPD72nP45DWBt955",
       "m69685605266",
-      "2Jb4S89zpBXzbkeuJ5sL2a"
+      "2Jb4S89zpBXzbkeuJ5sL2a",
+      "2Jb5RwRfKvKfsRSJXdKxBp",
+      "2Jb5TNZmEtRDoZasm9pjQ7",
+      "2Jb5TQU6qHv8LQz2oHkMeT",
+      "2Jb5TSKXKSfbetSHcqKvnd",
+      "2Jb5TT8y4pSxg7tiRqZWfC",
+      "2Jb5TUXPYrUDfreXayajWj",
+      "2Jb5TVGRVv8XmrzoiToqwA",
+      "2Jb5TVbqfxVLdBHKywiqKG",
+      "2Jb5bZAyRenCVjdFuk4JTt",
+      "2Jb5gXr76LRsk88a9Xxzig"
     ],
     "failed": {}
   },
